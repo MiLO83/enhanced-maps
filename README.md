@@ -1,6 +1,6 @@
 # mGBA-js Enhanced Maps
 
-Community-contributed AI-enhanced maps for [mGBA-js](https://github.com/mGBA-js/mGBA-js), the GBA emulator with AI-powered map enhancement.
+Community-contributed AI-enhanced maps for [mGBA-js](https://github.com/MiLO83/mGBA-js), the GBA emulator with AI-powered map enhancement.
 
 ## What is this?
 
