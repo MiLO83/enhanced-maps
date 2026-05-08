@@ -1,0 +1,9 @@
+name = "mgba-community"
+main = "upload-worker.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+GITHUB_REPO = "MiLO83/enhanced-maps"
+
+# GITHUB_TOKEN should be set as a secret, not here
+# Run: wrangler secret put GITHUB_TOKEN
