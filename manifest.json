@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-05-08T00:00:00Z",
+  "description": "Community-contributed AI-enhanced maps for mGBA-js",
+  "repository": "https://github.com/mGBA-js/enhanced-maps",
+  "sets": [
+    {
+      "id": "BZ5E_fantasy_001",
+      "gameCode": "BZ5E",
+      "gameCodes": ["BZ5E", "BZ5P"],
+      "name": "FFV Fantasy Remaster",
+      "prompt": "fantasy adventure scene, highly detailed, professional illustration, vibrant colors, atmospheric lighting, masterpiece quality",
+      "style": "fantasy",
+      "styleName": "Fantasy Remaster",
+      "styleDescription": "Transforms pixel art into detailed fantasy illustrations with rich colors and atmospheric lighting",
+      "author": "mGBA-js Community",
+      "version": 1,
+      "previewUrl": "https://raw.githubusercontent.com/mGBA-js/enhanced-maps/main/sets/BZ5E_fantasy_001/preview.webp",
+      "maps": []
+    }
+  ],
+  "styles": [
+    {
+      "id": "fantasy",
+      "name": "Fantasy Remaster",
+      "description": "Detailed fantasy illustrations with rich colors",
+      "prompt": "fantasy adventure scene, highly detailed, professional illustration, vibrant colors, atmospheric lighting"
+    },
+    {
+      "id": "watercolor",
+      "name": "Watercolor Art",
+      "description": "Soft watercolor painting style with gentle gradients",
+      "prompt": "watercolor painting, soft colors, artistic, gentle gradients, hand-painted look"
+    },
+    {
+      "id": "anime",
+      "name": "Anime Style",
+      "description": "Clean anime/manga inspired artwork",
+      "prompt": "anime style, clean lines, vibrant colors, studio ghibli inspired, detailed backgrounds"
+    },
+    {
+      "id": "realistic",
+      "name": "Realistic",
+      "description": "Photorealistic interpretation of game environments",
+      "prompt": "photorealistic, detailed textures, natural lighting, cinematic, 8k quality"
+    },
+    {
+      "id": "oilpainting",
+      "name": "Oil Painting",
+      "description": "Classical oil painting style with rich textures",
+      "prompt": "oil painting, classical art style, rich textures, dramatic lighting, museum quality"
+    }
+  ],
+  "games": {
+    "BZ5E": { "name": "Final Fantasy V Advance", "region": "USA" },
+    "BZ5P": { "name": "Final Fantasy V Advance", "region": "EUR" },
+    "AFSE": { "name": "Final Fantasy Tactics Advance", "region": "USA" },
+    "B6RE": { "name": "Final Fantasy VI Advance", "region": "USA" },
+    "BPEE": { "name": "Pokemon Emerald", "region": "USA" },
+    "AXVE": { "name": "Pokemon Ruby", "region": "USA" },
+    "AXPE": { "name": "Pokemon Sapphire", "region": "USA" }
+  }
+}

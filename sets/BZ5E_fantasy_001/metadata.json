@@ -1,0 +1,14 @@
+{
+  "id": "BZ5E_fantasy_001",
+  "gameCode": "BZ5E",
+  "gameCodes": ["BZ5E", "BZ5P"],
+  "name": "FFV Fantasy Remaster",
+  "prompt": "fantasy adventure scene, highly detailed, professional illustration, vibrant colors, atmospheric lighting, masterpiece quality",
+  "style": "fantasy",
+  "styleName": "Fantasy Remaster",
+  "styleDescription": "Transforms pixel art into detailed fantasy illustrations with rich colors and atmospheric lighting",
+  "author": "mGBA-js Community",
+  "version": 1,
+  "createdAt": "2026-05-08T00:00:00Z",
+  "maps": []
+}
